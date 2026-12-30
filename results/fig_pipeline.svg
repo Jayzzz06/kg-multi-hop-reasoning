@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" font-family="Microsoft YaHei, SimHei, sans-serif"><rect width="760" height="250" fill="#ffffff"/>
+<rect x="18" y="30" width="154" height="96" rx="6" fill="#f7f9fb" stroke="#b9c6d3"/>
+<text x="30" y="54" font-size="13.5" font-weight="600" fill="#1f4e79">① 候选生成</text>
+<text x="30" y="76" font-size="10.5" fill="#36404a">产生式规则前向链</text>
+<text x="30" y="94" font-size="10.5" fill="#36404a">54 条三元组邻接展开</text>
+<text x="30" y="146" font-size="10" fill="#6b7580">规则 7 条 · 实体 48 个</text>
+<line x1="176" y1="78.0" x2="196" y2="78.0" stroke="#6b7580" stroke-width="1.4"/>
+<polygon points="196,78.0 189,74.0 189,82.0" fill="#6b7580"/>
+<rect x="202" y="30" width="154" height="96" rx="6" fill="#f7f9fb" stroke="#b9c6d3"/>
+<text x="214" y="54" font-size="13.5" font-weight="600" fill="#1f4e79">② 路径搜索</text>
+<text x="214" y="76" font-size="10.5" fill="#36404a">全枚举 / BFS</text>
+<text x="214" y="94" font-size="10.5" fill="#36404a">Dijkstra / A*</text>
+<text x="214" y="146" font-size="10" fill="#6b7580">24 个查询 · 4 种算法</text>
+<line x1="360" y1="78.0" x2="380" y2="78.0" stroke="#6b7580" stroke-width="1.4"/>
+<polygon points="380,78.0 373,74.0 373,82.0" fill="#6b7580"/>
+<rect x="386" y="30" width="154" height="96" rx="6" fill="#f7f9fb" stroke="#b9c6d3"/>
+<text x="398" y="54" font-size="13.5" font-weight="600" fill="#1f4e79">③ 校验与校准</text>
+<text x="398" y="76" font-size="10.5" fill="#36404a">小样本均值-方差校准</text>
+<text x="398" y="94" font-size="10.5" fill="#36404a">朴素贝叶斯 / D-S 融合</text>
+<text x="398" y="146" font-size="10" fill="#6b7580">带钢 5-shot · 故障 6000 样本</text>
+<line x1="544" y1="78.0" x2="564" y2="78.0" stroke="#6b7580" stroke-width="1.4"/>
+<polygon points="564,78.0 557,74.0 557,82.0" fill="#6b7580"/>
+<rect x="570" y="30" width="154" height="96" rx="6" fill="#f7f9fb" stroke="#b9c6d3"/>
+<text x="582" y="54" font-size="13.5" font-weight="600" fill="#1f4e79">④ 输出</text>
+<text x="582" y="76" font-size="10.5" fill="#36404a">解释路径与代价</text>
+<text x="582" y="94" font-size="10.5" fill="#36404a">候选疾病、覆盖率、拒判</text>
+<text x="582" y="146" font-size="10" fill="#6b7580">代价一致率 · 准确率 · macro-F1</text>
+<rect x="18" y="176" width="724" height="42" rx="4" fill="#eef3f8" stroke="#c9d6e3"/>
+<text x="380.0" y="202" text-anchor="middle" font-size="11.5" fill="#36404a">统一验证：扩展节点数 · 最优代价一致率 · 准确率 / macro-F1 · 覆盖率 · 耗时</text></svg>

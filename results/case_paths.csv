@@ -1,0 +1,25 @@
+﻿task,start,goal,hops,cost,path
+t01,流涕,急性支气管炎,2,2.4,流涕 -[has_symptom]-> 普通感冒 -[has_complication]-> 急性支气管炎
+t02,全身酸痛,细菌性肺炎,2,2.4,全身酸痛 -[has_symptom]-> 流行性感冒 -[has_complication]-> 细菌性肺炎
+t03,鼻痒,支气管哮喘,2,2.4,鼻痒 -[has_symptom]-> 过敏性鼻炎 -[has_complication]-> 支气管哮喘
+t04,头痛,细菌性肺炎,2,2.4,头痛 -[has_symptom]-> 流行性感冒 -[has_complication]-> 细菌性肺炎
+t05,清水样鼻涕,支气管哮喘,2,2.4,清水样鼻涕 -[has_symptom]-> 过敏性鼻炎 -[has_complication]-> 支气管哮喘
+t06,咽痛,急性支气管炎,2,2.4,咽痛 -[has_symptom]-> 普通感冒 -[has_complication]-> 急性支气管炎
+t07,阵发性打喷嚏,支气管哮喘,2,2.4,阵发性打喷嚏 -[has_symptom]-> 过敏性鼻炎 -[has_complication]-> 支气管哮喘
+t08,乏力,胸痛,3,3.4,乏力 -[has_symptom]-> 流行性感冒 -[has_complication]-> 细菌性肺炎 -[has_symptom]-> 胸痛
+t09,流涕,对乙酰氨基酚,2,2.2,流涕 -[has_symptom]-> 普通感冒 -[treat_with]-> 对乙酰氨基酚
+t10,咳黄脓痰,阿莫西林,2,2.2,咳黄脓痰 -[has_symptom]-> 细菌性肺炎 -[treat_with]-> 阿莫西林
+t11,喘息,布地奈德,2,2.2,喘息 -[has_symptom]-> 支气管哮喘 -[treat_with]-> 布地奈德
+t12,盗汗,异烟肼,2,2.2,盗汗 -[has_symptom]-> 肺结核 -[treat_with]-> 异烟肼
+t13,活动后气短,噻托溴铵,2,2.2,活动后气短 -[has_symptom]-> 慢性阻塞性肺疾病 -[treat_with]-> 噻托溴铵
+t14,清水样鼻涕,氯雷他定,2,2.2,清水样鼻涕 -[has_symptom]-> 过敏性鼻炎 -[treat_with]-> 氯雷他定
+t15,咯血,感染科,2,1.8,咯血 -[has_symptom]-> 肺结核 -[visit]-> 感染科
+t16,胸痛,呼吸内科,2,1.8,胸痛 -[has_symptom]-> 细菌性肺炎 -[visit]-> 呼吸内科
+t17,鼻痒,耳鼻喉科,2,1.8,鼻痒 -[has_symptom]-> 过敏性鼻炎 -[visit]-> 耳鼻喉科
+t18,咳黄脓痰,呼吸内科,2,1.8,咳黄脓痰 -[has_symptom]-> 细菌性肺炎 -[visit]-> 呼吸内科
+t19,高热,胸痛,2,2.0,高热 -[has_symptom]-> 细菌性肺炎 -[has_symptom]-> 胸痛
+t20,胸痛,咳嗽,2,2.0,胸痛 -[has_symptom]-> 细菌性肺炎 -[has_symptom]-> 咳嗽
+t21,咳痰,活动后气短,2,2.0,咳痰 -[has_symptom]-> 慢性阻塞性肺疾病 -[has_symptom]-> 活动后气短
+t22,气短,喘息,2,2.0,气短 -[has_symptom]-> 支气管哮喘 -[has_symptom]-> 喘息
+t23,咯血,呼吸道传染病,2,2.6,咯血 -[has_symptom]-> 肺结核 -[is_a]-> 呼吸道传染病
+t24,咳嗽,咯血,6,6.0,咳嗽 -[has_symptom]-> 急性支气管炎 -[has_symptom]-> 咳痰 -[has_symptom]-> 慢性阻塞性肺疾病 -[has_symptom]-> 慢性咳嗽 -[has_symptom]-> 肺结核 -[has_symptom]-> 咯血

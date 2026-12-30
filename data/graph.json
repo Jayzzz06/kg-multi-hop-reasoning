@@ -1,0 +1,616 @@
+{
+  "stats": {
+    "nodes": 48,
+    "edges": 54,
+    "relations": {
+      "is_a": 13,
+      "has_symptom": 28,
+      "treat_with": 7,
+      "has_complication": 3,
+      "visit": 3
+    },
+    "types": {
+      "症状": 24,
+      "概念": 6,
+      "疾病": 8,
+      "科室": 3,
+      "药物": 7
+    }
+  },
+  "rel_cost": {
+    "is_a": 1.6,
+    "has_symptom": 1.0,
+    "treat_with": 1.2,
+    "has_complication": 1.4,
+    "visit": 0.8
+  },
+  "nodes": [
+    {
+      "id": "上呼吸道感染",
+      "type": "概念"
+    },
+    {
+      "id": "上呼吸道过敏性疾病",
+      "type": "概念"
+    },
+    {
+      "id": "下呼吸道感染",
+      "type": "概念"
+    },
+    {
+      "id": "乏力",
+      "type": "症状"
+    },
+    {
+      "id": "低热",
+      "type": "症状"
+    },
+    {
+      "id": "全身酸痛",
+      "type": "症状"
+    },
+    {
+      "id": "呼吸内科",
+      "type": "科室"
+    },
+    {
+      "id": "呼吸系统疾病",
+      "type": "概念"
+    },
+    {
+      "id": "呼吸道传染病",
+      "type": "概念"
+    },
+    {
+      "id": "咯血",
+      "type": "症状"
+    },
+    {
+      "id": "咳嗽",
+      "type": "症状"
+    },
+    {
+      "id": "咳痰",
+      "type": "症状"
+    },
+    {
+      "id": "咳黄脓痰",
+      "type": "症状"
+    },
+    {
+      "id": "咽痛",
+      "type": "症状"
+    },
+    {
+      "id": "喘息",
+      "type": "症状"
+    },
+    {
+      "id": "噻托溴铵",
+      "type": "药物"
+    },
+    {
+      "id": "夜间咳嗽",
+      "type": "症状"
+    },
+    {
+      "id": "头痛",
+      "type": "症状"
+    },
+    {
+      "id": "奥司他韦",
+      "type": "药物"
+    },
+    {
+      "id": "对乙酰氨基酚",
+      "type": "药物"
+    },
+    {
+      "id": "布地奈德",
+      "type": "药物"
+    },
+    {
+      "id": "异烟肼",
+      "type": "药物"
+    },
+    {
+      "id": "急性支气管炎",
+      "type": "疾病"
+    },
+    {
+      "id": "感染科",
+      "type": "科室"
+    },
+    {
+      "id": "慢性咳嗽",
+      "type": "症状"
+    },
+    {
+      "id": "慢性气道炎症性疾病",
+      "type": "概念"
+    },
+    {
+      "id": "慢性阻塞性肺疾病",
+      "type": "疾病"
+    },
+    {
+      "id": "打喷嚏",
+      "type": "症状"
+    },
+    {
+      "id": "支气管哮喘",
+      "type": "疾病"
+    },
+    {
+      "id": "普通感冒",
+      "type": "疾病"
+    },
+    {
+      "id": "气短",
+      "type": "症状"
+    },
+    {
+      "id": "氯雷他定",
+      "type": "药物"
+    },
+    {
+      "id": "活动后气短",
+      "type": "症状"
+    },
+    {
+      "id": "流涕",
+      "type": "症状"
+    },
+    {
+      "id": "流行性感冒",
+      "type": "疾病"
+    },
+    {
+      "id": "消瘦",
+      "type": "症状"
+    },
+    {
+      "id": "清水样鼻涕",
+      "type": "症状"
+    },
+    {
+      "id": "盗汗",
+      "type": "症状"
+    },
+    {
+      "id": "细菌性肺炎",
+      "type": "疾病"
+    },
+    {
+      "id": "耳鼻喉科",
+      "type": "科室"
+    },
+    {
+      "id": "肺结核",
+      "type": "疾病"
+    },
+    {
+      "id": "胸痛",
+      "type": "症状"
+    },
+    {
+      "id": "过敏性鼻炎",
+      "type": "疾病"
+    },
+    {
+      "id": "阵发性打喷嚏",
+      "type": "症状"
+    },
+    {
+      "id": "阿莫西林",
+      "type": "药物"
+    },
+    {
+      "id": "高热",
+      "type": "症状"
+    },
+    {
+      "id": "鼻塞",
+      "type": "症状"
+    },
+    {
+      "id": "鼻痒",
+      "type": "症状"
+    }
+  ],
+  "edges": [
+    {
+      "source": "普通感冒",
+      "rel": "is_a",
+      "target": "上呼吸道感染",
+      "cost": 1.6
+    },
+    {
+      "source": "流行性感冒",
+      "rel": "is_a",
+      "target": "呼吸道传染病",
+      "cost": 1.6
+    },
+    {
+      "source": "急性支气管炎",
+      "rel": "is_a",
+      "target": "下呼吸道感染",
+      "cost": 1.6
+    },
+    {
+      "source": "细菌性肺炎",
+      "rel": "is_a",
+      "target": "下呼吸道感染",
+      "cost": 1.6
+    },
+    {
+      "source": "过敏性鼻炎",
+      "rel": "is_a",
+      "target": "上呼吸道过敏性疾病",
+      "cost": 1.6
+    },
+    {
+      "source": "支气管哮喘",
+      "rel": "is_a",
+      "target": "慢性气道炎症性疾病",
+      "cost": 1.6
+    },
+    {
+      "source": "慢性阻塞性肺疾病",
+      "rel": "is_a",
+      "target": "慢性气道炎症性疾病",
+      "cost": 1.6
+    },
+    {
+      "source": "肺结核",
+      "rel": "is_a",
+      "target": "呼吸道传染病",
+      "cost": 1.6
+    },
+    {
+      "source": "上呼吸道感染",
+      "rel": "is_a",
+      "target": "呼吸系统疾病",
+      "cost": 1.6
+    },
+    {
+      "source": "下呼吸道感染",
+      "rel": "is_a",
+      "target": "呼吸系统疾病",
+      "cost": 1.6
+    },
+    {
+      "source": "呼吸道传染病",
+      "rel": "is_a",
+      "target": "呼吸系统疾病",
+      "cost": 1.6
+    },
+    {
+      "source": "上呼吸道过敏性疾病",
+      "rel": "is_a",
+      "target": "呼吸系统疾病",
+      "cost": 1.6
+    },
+    {
+      "source": "慢性气道炎症性疾病",
+      "rel": "is_a",
+      "target": "呼吸系统疾病",
+      "cost": 1.6
+    },
+    {
+      "source": "普通感冒",
+      "rel": "has_symptom",
+      "target": "流涕",
+      "cost": 1.0
+    },
+    {
+      "source": "普通感冒",
+      "rel": "has_symptom",
+      "target": "鼻塞",
+      "cost": 1.0
+    },
+    {
+      "source": "普通感冒",
+      "rel": "has_symptom",
+      "target": "打喷嚏",
+      "cost": 1.0
+    },
+    {
+      "source": "普通感冒",
+      "rel": "has_symptom",
+      "target": "咽痛",
+      "cost": 1.0
+    },
+    {
+      "source": "普通感冒",
+      "rel": "has_symptom",
+      "target": "低热",
+      "cost": 1.0
+    },
+    {
+      "source": "流行性感冒",
+      "rel": "has_symptom",
+      "target": "高热",
+      "cost": 1.0
+    },
+    {
+      "source": "流行性感冒",
+      "rel": "has_symptom",
+      "target": "全身酸痛",
+      "cost": 1.0
+    },
+    {
+      "source": "流行性感冒",
+      "rel": "has_symptom",
+      "target": "乏力",
+      "cost": 1.0
+    },
+    {
+      "source": "流行性感冒",
+      "rel": "has_symptom",
+      "target": "头痛",
+      "cost": 1.0
+    },
+    {
+      "source": "急性支气管炎",
+      "rel": "has_symptom",
+      "target": "咳嗽",
+      "cost": 1.0
+    },
+    {
+      "source": "急性支气管炎",
+      "rel": "has_symptom",
+      "target": "咳痰",
+      "cost": 1.0
+    },
+    {
+      "source": "细菌性肺炎",
+      "rel": "has_symptom",
+      "target": "高热",
+      "cost": 1.0
+    },
+    {
+      "source": "细菌性肺炎",
+      "rel": "has_symptom",
+      "target": "咳嗽",
+      "cost": 1.0
+    },
+    {
+      "source": "细菌性肺炎",
+      "rel": "has_symptom",
+      "target": "咳黄脓痰",
+      "cost": 1.0
+    },
+    {
+      "source": "细菌性肺炎",
+      "rel": "has_symptom",
+      "target": "胸痛",
+      "cost": 1.0
+    },
+    {
+      "source": "过敏性鼻炎",
+      "rel": "has_symptom",
+      "target": "阵发性打喷嚏",
+      "cost": 1.0
+    },
+    {
+      "source": "过敏性鼻炎",
+      "rel": "has_symptom",
+      "target": "清水样鼻涕",
+      "cost": 1.0
+    },
+    {
+      "source": "过敏性鼻炎",
+      "rel": "has_symptom",
+      "target": "鼻痒",
+      "cost": 1.0
+    },
+    {
+      "source": "支气管哮喘",
+      "rel": "has_symptom",
+      "target": "喘息",
+      "cost": 1.0
+    },
+    {
+      "source": "支气管哮喘",
+      "rel": "has_symptom",
+      "target": "夜间咳嗽",
+      "cost": 1.0
+    },
+    {
+      "source": "支气管哮喘",
+      "rel": "has_symptom",
+      "target": "气短",
+      "cost": 1.0
+    },
+    {
+      "source": "慢性阻塞性肺疾病",
+      "rel": "has_symptom",
+      "target": "慢性咳嗽",
+      "cost": 1.0
+    },
+    {
+      "source": "慢性阻塞性肺疾病",
+      "rel": "has_symptom",
+      "target": "咳痰",
+      "cost": 1.0
+    },
+    {
+      "source": "慢性阻塞性肺疾病",
+      "rel": "has_symptom",
+      "target": "活动后气短",
+      "cost": 1.0
+    },
+    {
+      "source": "肺结核",
+      "rel": "has_symptom",
+      "target": "慢性咳嗽",
+      "cost": 1.0
+    },
+    {
+      "source": "肺结核",
+      "rel": "has_symptom",
+      "target": "咯血",
+      "cost": 1.0
+    },
+    {
+      "source": "肺结核",
+      "rel": "has_symptom",
+      "target": "盗汗",
+      "cost": 1.0
+    },
+    {
+      "source": "肺结核",
+      "rel": "has_symptom",
+      "target": "消瘦",
+      "cost": 1.0
+    },
+    {
+      "source": "普通感冒",
+      "rel": "treat_with",
+      "target": "对乙酰氨基酚",
+      "cost": 1.2
+    },
+    {
+      "source": "流行性感冒",
+      "rel": "treat_with",
+      "target": "奥司他韦",
+      "cost": 1.2
+    },
+    {
+      "source": "细菌性肺炎",
+      "rel": "treat_with",
+      "target": "阿莫西林",
+      "cost": 1.2
+    },
+    {
+      "source": "过敏性鼻炎",
+      "rel": "treat_with",
+      "target": "氯雷他定",
+      "cost": 1.2
+    },
+    {
+      "source": "支气管哮喘",
+      "rel": "treat_with",
+      "target": "布地奈德",
+      "cost": 1.2
+    },
+    {
+      "source": "肺结核",
+      "rel": "treat_with",
+      "target": "异烟肼",
+      "cost": 1.2
+    },
+    {
+      "source": "慢性阻塞性肺疾病",
+      "rel": "treat_with",
+      "target": "噻托溴铵",
+      "cost": 1.2
+    },
+    {
+      "source": "流行性感冒",
+      "rel": "has_complication",
+      "target": "细菌性肺炎",
+      "cost": 1.4
+    },
+    {
+      "source": "普通感冒",
+      "rel": "has_complication",
+      "target": "急性支气管炎",
+      "cost": 1.4
+    },
+    {
+      "source": "过敏性鼻炎",
+      "rel": "has_complication",
+      "target": "支气管哮喘",
+      "cost": 1.4
+    },
+    {
+      "source": "细菌性肺炎",
+      "rel": "visit",
+      "target": "呼吸内科",
+      "cost": 0.8
+    },
+    {
+      "source": "肺结核",
+      "rel": "visit",
+      "target": "感染科",
+      "cost": 0.8
+    },
+    {
+      "source": "过敏性鼻炎",
+      "rel": "visit",
+      "target": "耳鼻喉科",
+      "cost": 0.8
+    }
+  ],
+  "rules": [
+    {
+      "if": [
+        "咽痛",
+        "打喷嚏",
+        "流涕",
+        "鼻塞"
+      ],
+      "then": "普通感冒",
+      "cf": 0.9
+    },
+    {
+      "if": [
+        "乏力",
+        "全身酸痛",
+        "头痛",
+        "高热"
+      ],
+      "then": "流行性感冒",
+      "cf": 0.88
+    },
+    {
+      "if": [
+        "咳嗽",
+        "咳黄脓痰",
+        "胸痛",
+        "高热"
+      ],
+      "then": "细菌性肺炎",
+      "cf": 0.85
+    },
+    {
+      "if": [
+        "咯血",
+        "慢性咳嗽",
+        "消瘦",
+        "盗汗"
+      ],
+      "then": "肺结核",
+      "cf": 0.8
+    },
+    {
+      "if": [
+        "清水样鼻涕",
+        "阵发性打喷嚏",
+        "鼻痒"
+      ],
+      "then": "过敏性鼻炎",
+      "cf": 0.9
+    },
+    {
+      "if": [
+        "喘息",
+        "夜间咳嗽",
+        "气短"
+      ],
+      "then": "支气管哮喘",
+      "cf": 0.85
+    },
+    {
+      "if": [
+        "咳痰",
+        "慢性咳嗽",
+        "活动后气短"
+      ],
+      "then": "慢性阻塞性肺疾病",
+      "cf": 0.82
+    }
+  ]
+}

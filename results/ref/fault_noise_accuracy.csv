@@ -1,0 +1,37 @@
+method,noise_probability,accuracy_mean,accuracy_sd
+Rule (selective),0.0,0.295167,0.017867
+Naive Bayes,0.0,0.6445,0.014026
+D-S / Dempster,0.0,0.544,0.016991
+D-S / Yager,0.0,0.520833,0.01854
+Hybrid (fixed),0.0,0.6445,0.014026
+Hybrid (validation tuned),0.0,0.6445,0.014026
+Rule (selective),0.1,0.256833,0.021044
+Naive Bayes,0.1,0.590667,0.018731
+D-S / Dempster,0.1,0.513,0.013237
+D-S / Yager,0.1,0.4915,0.016077
+Hybrid (fixed),0.1,0.590667,0.018731
+Hybrid (validation tuned),0.1,0.590667,0.018731
+Rule (selective),0.2,0.2165,0.009832
+Naive Bayes,0.2,0.526667,0.019852
+D-S / Dempster,0.2,0.478167,0.012602
+D-S / Yager,0.2,0.457833,0.017634
+Hybrid (fixed),0.2,0.526667,0.019852
+Hybrid (validation tuned),0.2,0.526667,0.019852
+Rule (selective),0.3,0.181333,0.01584
+Naive Bayes,0.3,0.458333,0.010392
+D-S / Dempster,0.3,0.4215,0.019206
+D-S / Yager,0.3,0.4105,0.016058
+Hybrid (fixed),0.3,0.458333,0.010392
+Hybrid (validation tuned),0.3,0.458333,0.010392
+Rule (selective),0.4,0.150167,0.014463
+Naive Bayes,0.4,0.400333,0.029021
+D-S / Dempster,0.4,0.375833,0.017687
+D-S / Yager,0.4,0.363667,0.022412
+Hybrid (fixed),0.4,0.400333,0.029021
+Hybrid (validation tuned),0.4,0.400333,0.029021
+Rule (selective),0.5,0.116833,0.014558
+Naive Bayes,0.5,0.355333,0.015305
+D-S / Dempster,0.5,0.340333,0.016079
+D-S / Yager,0.5,0.332,0.012851
+Hybrid (fixed),0.5,0.355333,0.015305
+Hybrid (validation tuned),0.5,0.355333,0.015305

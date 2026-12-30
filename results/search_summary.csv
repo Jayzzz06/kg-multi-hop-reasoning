@@ -1,0 +1,5 @@
+﻿algo,success_rate,optimal_rate,avg_expanded,avg_generated,avg_time_ms,avg_hops,avg_cost,avg_candidates
+Enum(L=6),1.0,1.0,101.08,1.83,0.0402,2.21,2.383,1.83
+BFS,1.0,0.958,8.79,12.5,0.003,2.17,2.408,
+Dijkstra,1.0,1.0,7.42,9.5,0.0058,2.21,2.383,
+A*,1.0,1.0,4.83,9.08,0.0062,2.21,2.383,

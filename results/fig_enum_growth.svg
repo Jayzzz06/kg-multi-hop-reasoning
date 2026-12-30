@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Microsoft YaHei, SimHei, sans-serif"><rect width="760" height="440" fill="#ffffff"/>
+<text x="380.0" y="28" text-anchor="middle" font-size="16" font-weight="600" fill="#333333">跳数上限放宽后枚举候选数与 A* 扩展节点数的变化</text>
+<text x="18" y="216.0" text-anchor="middle" font-size="13" fill="#333333" transform="rotate(-90 18 216.0)">平均数量（/查询）</text>
+<text x="405.0" y="422" text-anchor="middle" font-size="13" fill="#333333">长度上限（跳）</text>
+<line x1="78" y1="378" x2="732" y2="378" stroke="#888"/>
+<line x1="78" y1="54" x2="78" y2="378" stroke="#888"/>
+<line x1="78" y1="378.0" x2="732" y2="378.0" stroke="#dfe3e8" stroke-width="1"/>
+<text x="70" y="382.0" text-anchor="end" font-size="11" fill="#555">0</text>
+<line x1="78" y1="313.2" x2="732" y2="313.2" stroke="#dfe3e8" stroke-width="1"/>
+<text x="70" y="317.2" text-anchor="end" font-size="11" fill="#555">40</text>
+<line x1="78" y1="248.4" x2="732" y2="248.4" stroke="#dfe3e8" stroke-width="1"/>
+<text x="70" y="252.4" text-anchor="end" font-size="11" fill="#555">80</text>
+<line x1="78" y1="183.6" x2="732" y2="183.6" stroke="#dfe3e8" stroke-width="1"/>
+<text x="70" y="187.6" text-anchor="end" font-size="11" fill="#555">120</text>
+<line x1="78" y1="118.8" x2="732" y2="118.8" stroke="#dfe3e8" stroke-width="1"/>
+<text x="70" y="122.8" text-anchor="end" font-size="11" fill="#555">160</text>
+<line x1="78" y1="54.0" x2="732" y2="54.0" stroke="#dfe3e8" stroke-width="1"/>
+<text x="70" y="58.0" text-anchor="end" font-size="11" fill="#555">200</text>
+<text x="78.0" y="398" text-anchor="middle" font-size="12" fill="#333333">2</text>
+<text x="241.5" y="398" text-anchor="middle" font-size="12" fill="#333333">3</text>
+<text x="405.0" y="398" text-anchor="middle" font-size="12" fill="#333333">4</text>
+<text x="568.5" y="398" text-anchor="middle" font-size="12" fill="#333333">5</text>
+<text x="732.0" y="398" text-anchor="middle" font-size="12" fill="#333333">6</text>
+<polyline points="78.0,363.8 241.5,353.6 405.0,333.4 568.5,301.1 732.0,214.3" fill="none" stroke="#3b6ea5" stroke-width="2.4"/>
+<circle cx="78.0" cy="363.8" r="4" fill="#3b6ea5"/>
+<text x="78.0" y="354.8" text-anchor="middle" font-size="11" fill="#3b6ea5">8.8</text>
+<circle cx="241.5" cy="353.6" r="4" fill="#3b6ea5"/>
+<text x="241.5" y="344.6" text-anchor="middle" font-size="11" fill="#3b6ea5">15.0</text>
+<circle cx="405.0" cy="333.4" r="4" fill="#3b6ea5"/>
+<text x="405.0" y="324.4" text-anchor="middle" font-size="11" fill="#3b6ea5">27.5</text>
+<circle cx="568.5" cy="301.1" r="4" fill="#3b6ea5"/>
+<text x="568.5" y="292.1" text-anchor="middle" font-size="11" fill="#3b6ea5">47.5</text>
+<circle cx="732.0" cy="214.3" r="4" fill="#3b6ea5"/>
+<text x="732.0" y="205.3" text-anchor="middle" font-size="11" fill="#3b6ea5">101.1</text>
+<line x1="542" y1="64" x2="560" y2="64" stroke="#3b6ea5" stroke-width="2.4"/>
+<text x="566" y="68" font-size="12" fill="#333333">枚举访问节点数</text>
+<polyline points="78.0,370.2 241.5,370.2 405.0,370.2 568.5,370.2 732.0,370.2" fill="none" stroke="#c0703a" stroke-width="2.4"/>
+<circle cx="78.0" cy="370.2" r="4" fill="#c0703a"/>
+<text x="78.0" y="361.2" text-anchor="middle" font-size="11" fill="#c0703a">4.8</text>
+<circle cx="241.5" cy="370.2" r="4" fill="#c0703a"/>
+<text x="241.5" y="361.2" text-anchor="middle" font-size="11" fill="#c0703a">4.8</text>
+<circle cx="405.0" cy="370.2" r="4" fill="#c0703a"/>
+<text x="405.0" y="361.2" text-anchor="middle" font-size="11" fill="#c0703a">4.8</text>
+<circle cx="568.5" cy="370.2" r="4" fill="#c0703a"/>
+<text x="568.5" y="361.2" text-anchor="middle" font-size="11" fill="#c0703a">4.8</text>
+<circle cx="732.0" cy="370.2" r="4" fill="#c0703a"/>
+<text x="732.0" y="361.2" text-anchor="middle" font-size="11" fill="#c0703a">4.8</text>
+<line x1="542" y1="84" x2="560" y2="84" stroke="#c0703a" stroke-width="2.4"/>
+<text x="566" y="88" font-size="12" fill="#333333">A* 扩展节点数</text>
+</svg>

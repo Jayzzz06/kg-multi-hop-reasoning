@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>呼吸疾病知识图谱 · 多跳推理演示</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>呼吸疾病知识图谱 · 多跳推理演示</h1>
+  <p class="sub">48 个实体、54 条三元组。对比全枚举、BFS、Dijkstra、A* 四种路径搜索，并演示产生式规则初筛加图谱解释的流程。</p>
+</header>
+
+<main>
+  <section class="panel control">
+    <div class="field">
+      <label for="start">起点</label>
+      <select id="start"></select>
+    </div>
+    <div class="field">
+      <label for="goal">终点</label>
+      <select id="goal"></select>
+    </div>
+    <div class="field">
+      <label>搜索算法</label>
+      <div class="algos">
+        <button data-algo="enum">全枚举</button>
+        <button data-algo="bfs">BFS</button>
+        <button data-algo="dijkstra">Dijkstra</button>
+        <button data-algo="astar" class="active">A*</button>
+      </div>
+    </div>
+    <button id="run" class="primary">搜索</button>
+
+    <div class="field">
+      <label>示例查询</label>
+      <div id="cases" class="cases"></div>
+    </div>
+
+    <div class="field rules">
+      <label>规则初筛（产生式规则 → 候选疾病）</label>
+      <div id="ruleList" class="rule-list"></div>
+      <div id="ruleResult" class="rule-result"></div>
+    </div>
+  </section>
+
+  <section class="panel graph-panel">
+    <svg id="graph" viewBox="0 0 1040 780" aria-label="知识图谱"></svg>
+    <div class="legend">
+      <span><i class="dot t-疾病"></i>疾病</span>
+      <span><i class="dot t-症状"></i>症状</span>
+      <span><i class="dot t-药物"></i>药物</span>
+      <span><i class="dot t-科室"></i>科室</span>
+      <span><i class="dot t-概念"></i>概念</span>
+      <span><i class="dot s-order"></i>被扩展</span>
+      <span><i class="dot s-path"></i>最优路径</span>
+      <label class="toggle"><input type="checkbox" id="showLabels"> 显示全部标签</label>
+    </div>
+  </section>
+
+  <section class="panel result">
+    <h2>搜索结果</h2>
+    <div class="metrics">
+      <div><b id="m-expanded">-</b><span>扩展节点</span></div>
+      <div><b id="m-candidates">-</b><span>候选路径</span></div>
+      <div><b id="m-hops">-</b><span>跳数</span></div>
+      <div><b id="m-cost">-</b><span>路径代价</span></div>
+      <div><b id="m-time">-</b><span>耗时(ms)</span></div>
+    </div>
+    <div id="pathBox" class="path-box">
+      <p class="placeholder">选好起点、终点和算法后点“搜索”。</p>
+    </div>
+    <div id="orderBox" class="order-box"></div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
