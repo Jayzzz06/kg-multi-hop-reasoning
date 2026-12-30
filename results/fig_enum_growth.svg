@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Microsoft YaHei, SimHei, sans-serif"><rect width="760" height="440" fill="#ffffff"/>
-<text x="380.0" y="28" text-anchor="middle" font-size="16" font-weight="600" fill="#333333">跳数上限放宽后枚举候选数与 A* 扩展节点数的变化</text>
+<text x="380.0" y="28" text-anchor="middle" font-size="16" font-weight="600" fill="#333333">跳数上限放宽后全枚举访问节点数与 A* 扩展节点数的变化</text>
 <text x="18" y="216.0" text-anchor="middle" font-size="13" fill="#333333" transform="rotate(-90 18 216.0)">平均数量（/查询）</text>
 <text x="405.0" y="422" text-anchor="middle" font-size="13" fill="#333333">长度上限（跳）</text>
 <line x1="78" y1="378" x2="732" y2="378" stroke="#888"/>

@@ -19,7 +19,7 @@ import svg_util
 ROOT = Path(__file__).resolve().parent.parent
 RESULTS = ROOT / "results"
 
-# 24 个查询：12 个症状→疾病，4 个疾病→疾病，4 个症状→药物，4 个症状→科室
+# 24 个查询：8 个症状→疾病，6 个症状→药物，4 个症状→科室，4 个症状→症状，2 个症状→概念
 TASKS = [
     # 症状 -> 疾病：多为 2 跳并发症链，t08 为 3 跳，t24 为 6 跳共症长链
     ("t01", "流涕", "急性支气管炎"),
@@ -267,7 +267,7 @@ def run_all():
     for r in summary:
         print(r)
 
-    # 枚举候选数随跳数上限的增长（同一批 24 个任务求平均）
+    # 枚举访问节点数随跳数上限的增长（同一批 24 个查询求平均）
     growth = []
     for L in (2, 3, 4, 5, 6):
         cand, exp_enum, exp_astar = [], [], []
@@ -353,7 +353,7 @@ def run_all():
         ylabel="平均扩展节点数",
         title="四种搜索在同一组 24 个查询上的平均扩展节点数",
     )
-    # 图 2：枚举候选数随跳数上限增长，对照 A*
+    # 图 2：枚举访问节点数随跳数上限增长，对照 A*
     svg_util.line_chart(
         RESULTS / "fig_enum_growth.svg",
         xs=[g["max_len"] for g in growth],
@@ -363,7 +363,7 @@ def run_all():
         ],
         xlabel="长度上限（跳）",
         ylabel="平均数量（/查询）",
-        title="跳数上限放宽后枚举候选数与 A* 扩展节点数的变化",
+        title="跳数上限放宽后全枚举访问节点数与 A* 扩展节点数的变化",
     )
 
 

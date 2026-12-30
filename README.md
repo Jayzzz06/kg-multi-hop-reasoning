@@ -72,7 +72,7 @@ docs/demo_script.md    1 分钟录屏的分镜
 - `results/enum_growth.csv`：跳数上限放宽时候选数与扩展节点数的变化。
 - `results/scale.csv`：挂无关叶子节点后的扩展节点数与耗时。
 - `results/fig_search_expand.svg`、`fig_enum_growth.svg`、`fig_scale.svg`：对应上面三组数据。
-- `results/ref/`：带钢小样本（`steel_*.csv`）和工业设备故障诊断（`fault_*.csv`）的原始结果表，由各自课堂实验项目生成，本仓库不包含它们的训练代码。
+- `results/ref/`：带钢小样本（`steel_*.csv`、`training_seeds.csv`）和工业设备故障诊断（`fault_*.csv`）的原始结果表，由各自课堂实验项目生成，本仓库不包含它们的训练代码。
 
 ## 数据来源
 
