@@ -110,12 +110,16 @@ function buildRules() {
     const b = document.createElement("button");
     b.textContent = `${[...rule.if].join("+")} → ${rule.then}`;
     b.onclick = () => {
-      const first = [...rule.if][0];
+      const syms = rule.if;
+      const first = syms[0];
       document.getElementById("start").value = first;
       document.getElementById("goal").value = rule.then;
+      // 这里直接把整条规则的前件当作已知症状，全部命中；得分 = 命中比例 × CF
+      const matched = syms.length;
+      const score = matched / syms.length * rule.cf;
       document.getElementById("ruleResult").textContent =
-        `匹配 ${rule.if.size}/${rule.if.size} 个症状，规则 CF = ${rule.cf}，综合得分 ${(1 * rule.cf).toFixed(2)}；候选疾病：${rule.then}`;
-      runSearch();
+        `前件 ${matched}/${syms.length} 个症状命中，规则 CF = ${rule.cf}，得分 ${score.toFixed(2)}；候选疾病：${rule.then}`;
+      runSearch(true);
     };
     box.appendChild(b);
   });
@@ -192,7 +196,8 @@ function onNodeClick(id) {
   runSearch();
 }
 
-async function runSearch() {
+async function runSearch(keepRule) {
+  if (!keepRule) document.getElementById("ruleResult").textContent = "";
   const start = document.getElementById("start").value;
   const goal = document.getElementById("goal").value;
   const url = `/api/search?start=${encodeURIComponent(start)}&goal=${encodeURIComponent(goal)}&algo=${ALGO}`;
@@ -202,6 +207,10 @@ async function runSearch() {
 
 function renderResult(res) {
   const $ = id => document.getElementById(id);
+  if (res.error) {
+    $("pathBox").innerHTML = '<p class="placeholder">起点或终点不在图谱里。</p>';
+    return;
+  }
   if (!res.found) {
     $("pathBox").innerHTML = `<p class="placeholder">起点到终点不连通。</p>`;
     return;

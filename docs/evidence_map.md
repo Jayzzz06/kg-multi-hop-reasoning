@@ -14,7 +14,8 @@
 | 四 4.5 故障诊断 | 0/20/50% 噪声：规则 0.295/0.217/0.117；Bayes 0.645/0.527/0.355；D-S 0.544/0.478/0.340；混合退化到 Bayes | `results/ref/fault_noise_accuracy.csv`、`fault_inference_comparison.csv` |
 | 四 4.5 D-S 对照 | 主表 20% 噪声 Dempster 0.478、Yager 0.458；单独冲突对照 0.471 / 0.448 | `results/ref/fault_inference_comparison.csv`、`results/ref/fault_ds_conflict.csv` |
 | 四 4.5 规则引擎扩展 | 无关规则 0→1000，全扫描检查 6.24→1567.08，索引恒 3.46 | `results/ref/fault_rule_engine_scaling.csv` |
+| 四 4.4 多种子 | 种子 2026 为主；三个种子平均：clean ResNet12 52.7%、Cal-weighted 51.5%；dark 37.4%/39.4%；ResNet12 clean 三种子 62.6/41.1/54.5 | `results/ref/training_seeds.csv` |
 | 五 5.3 多种子 | 主种子 2026 加两个附加种子 2027、2028 的准确率均值与样本标准差 | `results/ref/training_seeds.csv` |
 | 五 局限 | 干扰节点 400 时 A* 21.83 接近 BFS 25.79；混合权重选到 0；规则覆盖 50% | 同上 |
 
-带钢与故障诊断的完整代码在各自课程实验项目里，不在本仓库；这里只保留结果表用于论文引用。
+带钢与故障诊断的源码放在 `ref_experiments/steel`、`ref_experiments/fault`，数据、权重和 ONNX 文件没有提交；论文引用的结果表在 `results/ref/`。

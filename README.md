@@ -60,6 +60,7 @@ web/                   演示前端（原生 HTML/CSS/JS）
 data/graph.json        图谱导出，方便查看
 results/               实验结果 CSV/SVG
 results/ref/           两类课堂实验的结果表（带钢、故障诊断），论文里引用
+ref_experiments/       这两次课堂实验的源码（steel、fault），数据与权重未提交
 tools/                 论文插图脚本
 docs/demo_script.md    1 分钟录屏的分镜
 ```
@@ -72,7 +73,7 @@ docs/demo_script.md    1 分钟录屏的分镜
 - `results/enum_growth.csv`：跳数上限放宽时候选数与扩展节点数的变化。
 - `results/scale.csv`：挂无关叶子节点后的扩展节点数与耗时。
 - `results/fig_search_expand.svg`、`fig_enum_growth.svg`、`fig_scale.svg`：对应上面三组数据。
-- `results/ref/`：带钢小样本（`steel_*.csv`、`training_seeds.csv`）和工业设备故障诊断（`fault_*.csv`）的原始结果表，由各自课堂实验项目生成，本仓库不包含它们的训练代码。
+- `results/ref/`：带钢小样本（`steel_*.csv`、`training_seeds.csv`）和工业设备故障诊断（`fault_*.csv`）的原始结果表，由各自课堂实验项目生成，源码在 `ref_experiments/`。
 
 ## 数据来源
 
@@ -86,4 +87,6 @@ docs/demo_script.md    1 分钟录屏的分镜
 - 边权是人工设定的，换一组权重，最优路径可能变化。
 - 启发式只利用了节点类型，遇到同类型的干扰节点区分不开，所以无关节点增多时 A* 的优势会缩小（400 个叶子时扩展到 21.83，接近 BFS 的 25.79）。
 - 枚举限长 6，超过 6 跳的路径不会被枚举到；这批查询的最优路径都不超过 6 跳。
+- 带钢表 5 是训练种子 2026 的结果；`results/ref/training_seeds.csv` 有三个种子的逐项数值，NEU 5-shot 平均后干净条件 ResNet12 52.7%、Cal-weighted 51.5%，暗光 37.4% 对 39.4%，方向与表 5 一致但差距缩小。
+- 故障诊断的训练数据由概率表合成，规则只有 3 条，覆盖率在 50% 左右。
 - 规则只有 7 条，覆盖的症状有限，演示里的规则初筛只是把规则得分算出来，没有做阈值判断。

@@ -81,7 +81,7 @@ RULES = [
 ]
 
 # 关系代价：按“这条边作为诊断证据的推理跨度”人工设定，不是学出来的。
-# 并发症链跨度最大，is_a 只表示归类，代价最低。
+# visit（疾病→科室）最直接，代价最低；is_a 只表示归类，借它横跳解释不通，代价最高。
 REL_COST = {
     "is_a": 1.6,
     "has_symptom": 1.0,
@@ -162,7 +162,8 @@ def make_heuristic(types, abs_adj):
     def h(node, goal):
         if node == goal:
             return 0.0
-        # 扩展实验挂上来的干扰节点没有类型，按 0 处理（0 总是不高估的下界）
+        # 扩展实验挂上来的干扰叶子也标成“症状”，所以同类型干扰分不出来；
+        # 这里查不到类型时返回 0，只是兜底。
         t = types.get(node)
         if t is None:
             return 0.0
